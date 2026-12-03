@@ -1,0 +1,13 @@
+{
+  "date": "THURSDAY 3 DECEMBER 2026",
+  "lead": {"icon": "strike", "region": "UKRAINE", "head": "Russian strike hits Kyiv shopping centre", "fact": "Mayor Klitschko: 4 killed in Obolon district. Berlin summons Russia's ambassador.", "badge": "REPORTED", "src": "Reuters · AP · Just Security"},
+  "cards": [
+    {"icon": "tanker", "region": "GULF", "head": "Tanker hits mine leaving Hormuz", "fact": "Iran's IRGC Navy says it caught fire. Claim, unconfirmed.", "badge": "CLAIM"},
+    {"icon": "cross", "region": "WEST BANK", "head": "Pope condemns church attacks", "fact": "Leo XIV cites arson at Taybeh church.", "badge": "OFFICIAL"},
+    {"icon": "atom", "region": "EUROPE", "head": "Denmark and France: nuclear pact", "fact": "Frederiksen meets Macron on deterrence declaration.", "badge": "REPORTED"},
+    {"icon": "wave", "region": "CLIMATE", "head": "WMO: El Niño lasts into 2027", "fact": "\"We are running out of superlatives.\"", "badge": "OFFICIAL"},
+    {"icon": "grain", "region": "AFRICA", "head": "UN seeks $2.8bn against famine", "fact": "Sudan: 19 million+ face acute hunger.", "badge": "OFFICIAL"},
+    {"icon": "flood", "region": "NEPAL", "head": "August floods: toll rises to 5,366", "fact": "About 4,000 missing now confirmed dead.", "badge": "REPORTED"}
+  ],
+  "excluded": "Supreme Court AR-15 hearing (2 Dec) · Mauritania boat capsizing (1 Dec) · Epstein estate $35m deal (2 Dec)"
+}
