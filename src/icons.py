@@ -1,5 +1,5 @@
 """Flat SVG icons, 100x100 viewBox, one per story. No text inside any icon."""
-INK, RED, GOLD, BLUE, SAND = "#14213d", "#d62828", "#f4a300", "#1d6fb8", "#fff3d6"
+INK, RED, GOLD, BLUE, SAND, GREEN = "#14213d", "#d62828", "#f4a300", "#1d6fb8", "#fff3d6", "#2a7f4f"
 
 ICONS = {
     "strike": f'<rect x="12" y="38" width="76" height="50" fill="{INK}"/><rect x="22" y="48" width="12" height="14" fill="{SAND}"/><rect x="44" y="48" width="12" height="14" fill="{SAND}"/><rect x="66" y="48" width="12" height="14" fill="{SAND}"/><rect x="42" y="68" width="16" height="20" fill="{SAND}"/><polygon points="50,2 60,22 82,14 68,34 90,40 62,42 56,56 46,40 18,44 38,30 24,12 44,22" fill="{RED}"/><circle cx="52" cy="28" r="9" fill="{GOLD}"/>',
@@ -12,6 +12,9 @@ ICONS = {
     "tower": f'<rect x="30" y="20" width="40" height="72" fill="{INK}"/><g fill="{SAND}"><rect x="38" y="30" width="8" height="8"/><rect x="54" y="30" width="8" height="8"/><rect x="38" y="48" width="8" height="8"/><rect x="54" y="48" width="8" height="8"/><rect x="38" y="66" width="8" height="8"/><rect x="54" y="66" width="8" height="8"/></g><polygon points="86,2 96,22 76,22" fill="{RED}"/><path d="M92 20 L66 44" stroke="{GOLD}" stroke-width="5"/><circle cx="66" cy="44" r="8" fill="{GOLD}"/>',
     "probe": f'<circle cx="38" cy="62" r="30" fill="{BLUE}"/><path d="M20 52 q10-12 22-6 q6 12-6 16 q-8 6-16-10z" fill="#3a9d4f"/><rect x="62" y="16" width="14" height="14" fill="{GOLD}" transform="rotate(35 69 23)"/><rect x="74" y="4" width="22" height="9" fill="{BLUE}" transform="rotate(35 85 8)"/><rect x="52" y="30" width="22" height="9" fill="{BLUE}" transform="rotate(35 63 34)"/><path d="M96 2 Q70 10 60 34" stroke="{GOLD}" stroke-width="3" fill="none" stroke-dasharray="4 4"/>',
     "bill": f'<rect x="20" y="8" width="60" height="84" fill="{SAND}" stroke="{INK}" stroke-width="5"/><g stroke="{INK}" stroke-width="5"><path d="M30 26 H70"/><path d="M30 40 H70"/><path d="M30 54 H56"/></g><path d="M52 90 Q70 60 96 38 L88 70 Z" fill="{RED}"/><polygon points="60,70 86,44 90,50 64,78" fill="{INK}"/>',
+    "train": f'<rect x="8" y="30" width="84" height="40" rx="8" fill="{GREEN}"/><rect x="8" y="52" width="84" height="8" fill="{GOLD}"/><g fill="{SAND}"><rect x="18" y="38" width="14" height="12"/><rect x="40" y="38" width="14" height="12"/><rect x="62" y="38" width="14" height="12"/></g><circle cx="26" cy="78" r="7" fill="{INK}"/><circle cx="74" cy="78" r="7" fill="{INK}"/><path d="M0 92 H100" stroke="{INK}" stroke-width="5"/>',
+    "chess": f'<rect x="14" y="80" width="72" height="12" fill="{INK}"/><path d="M26 80 Q30 54 42 46 Q30 40 38 24 Q50 8 66 22 L58 30 L74 40 Q70 52 66 56 Q74 70 74 80 Z" fill="{INK}"/><circle cx="52" cy="28" r="4" fill="{SAND}"/>',
+    "scales": f'<rect x="46" y="14" width="8" height="70" fill="{INK}"/><rect x="26" y="84" width="48" height="8" fill="{INK}"/><rect x="12" y="22" width="76" height="6" fill="{INK}"/><path d="M12 28 L2 56 H34 Z" fill="{GOLD}"/><path d="M88 28 L66 56 H98 Z" fill="{BLUE}"/>',
     "medal": f'<polygon points="24,4 44,4 54,40 36,40" fill="{BLUE}"/><polygon points="76,4 56,4 46,40 64,40" fill="{RED}"/><circle cx="50" cy="66" r="28" fill="{GOLD}" stroke="{INK}" stroke-width="5"/><circle cx="50" cy="66" r="16" fill="none" stroke="{INK}" stroke-width="4"/>',
 }
 

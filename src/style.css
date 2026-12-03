@@ -10,20 +10,26 @@ body {
 
 header { background: #14213d; color: #fff; padding: 8px 18px; border-radius: 6px; text-align: center; }
 .kick  { font-size: 17px; letter-spacing: 3px; color: #f4a300; font-weight: 800; }
-.date  { font-size: 56px; font-weight: 900; line-height: 1.05; }
+.date  { font-size: 54px; font-weight: 900; line-height: 1.05; }
 .strip { font-size: 19px; font-weight: 700; color: #e8e2cf; margin-top: 2px; }
 
 .lead { display: flex; gap: 18px; align-items: center; background: #fff; border: 5px solid #d62828; border-radius: 6px; padding: 8px 18px; }
-.lead h1 { font-size: 36px; line-height: 1.05; font-weight: 900; margin: 4px 0; }
+.lead h1 { font-size: 33px; line-height: 1.05; font-weight: 900; margin: 4px 0; }
 .lead p  { font-size: 22px; font-weight: 700; line-height: 1.2; }
 .lead .tag { font-size: 24px; }
 .lead .badge { font-size: 20px; padding: 3px 10px; }
 
-.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; flex: 1; }
-.card { background: #fff; border: 3px solid #14213d; border-radius: 6px; padding: 7px 10px; display: flex; flex-direction: column; gap: 4px; }
+.numbers { display: grid; grid-template-columns: repeat(6, 1fr); background: #fff3d6; border: 3px solid #14213d; border-radius: 6px; text-align: center; padding: 3px 0; }
+.numbers div { display: flex; flex-direction: column; border-right: 2px solid #c9b98f; }
+.numbers div:last-child { border-right: 0; }
+.numbers b { font-size: 29px; font-weight: 900; line-height: 1.1; color: #d62828; }
+.numbers span { font-size: 14px; font-weight: 800; line-height: 1.1; }
+
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; flex: 1; }
+.card { background: #fff; border: 3px solid #14213d; border-radius: 6px; padding: 5px 9px; display: flex; flex-direction: column; gap: 2px; }
 .card .top { display: flex; align-items: center; gap: 8px; }
-.card h2 { font-size: 23px; line-height: 1.08; font-weight: 900; }
-.card p  { font-size: 17px; font-weight: 700; line-height: 1.2; color: #2a3558; }
+.card h2 { font-size: 21px; line-height: 1.05; font-weight: 900; }
+.card p  { font-size: 16px; font-weight: 700; line-height: 1.15; color: #2a3558; }
 
 .tag   { font-size: 18px; font-weight: 900; letter-spacing: 1px; color: #d62828; }
 .badge { display: inline-block; color: #fff; font-size: 16px; font-weight: 900; padding: 2px 8px; border-radius: 3px; letter-spacing: 1px; }

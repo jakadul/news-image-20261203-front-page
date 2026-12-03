@@ -17,16 +17,21 @@ def badge(kind: str) -> str:
 
 def card(item: tuple) -> str:
     name, region, head, fact, kind = item
-    return (f'<div class="card"><div class="top">{icon(name, 46)}'
+    return (f'<div class="card"><div class="top">{icon(name, 40)}'
             f'<div><div class="tag">{region}</div>{badge(kind)}</div></div>'
             f'<h2>{head}</h2><p>{fact}</p></div>')
 
 
 def lead_panel() -> str:
     name, region, head, fact, kind = stories.LEAD
-    return (f'<div class="lead">{icon(name, 120)}<div>'
+    return (f'<div class="lead">{icon(name, 96)}<div>'
             f'<div class="tag">{region} · TOP STORY {badge(kind)}</div>'
             f'<h1>{head}</h1><p>{fact}</p></div></div>')
+
+
+def numbers_panel() -> str:
+    cells = "".join(f'<div><b>{figure}</b><span>{caption}</span></div>' for figure, caption in stories.NUMBERS)
+    return f'<div class="numbers">{cells}</div>'
 
 
 def also_panel() -> str:
@@ -40,7 +45,7 @@ def page() -> str:
     return (f'<!doctype html><meta charset="utf-8"><style>{css}</style><body>'
             f'<header><div class="kick">WORLD NEWS IN ONE IMAGE</div>'
             f'<div class="date">{stories.DATE}</div><div class="strip">{stories.STRIP}</div></header>'
-            f'{lead_panel()}<div class="grid">{cards}</div>{also_panel()}'
+            f'{numbers_panel()}{lead_panel()}<div class="grid">{cards}</div>{also_panel()}'
             f'<footer><b>DATE CHECK — left out, other days:</b> {stories.LEFT_OUT}</footer></body>')
 
 
